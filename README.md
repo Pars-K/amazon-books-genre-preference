@@ -1,13 +1,13 @@
-# پیش‌بینی گرایش ژانری از متن نقد کتاب
+# تشخیص ژانر کتاب از متن نقد
 
-پروژهٔ درس تحلیل داده با مجموعهٔ Amazon Reviews’23 Books. سؤال ۱۰ می‌پرسد از یک نقد تا چه حد می‌توان گرایش نویسنده را از روی نوشتارش پیش‌بینی کرد. گرایش مرجع را از سابقهٔ نقد کتاب‌های دیگر همان فرد برآورد می‌کنیم.
+پروژهٔ تحلیل داده با Amazon Reviews’23 Books. [هدف جاری و سابقهٔ تغییر سؤال](CURRENT_GOAL.md) و [گزارش فاز سوم](reports/phase3.pdf) از بررسی گرایش نویسنده تا تشخیص ژانر کتاب را پوشش می‌دهند.
 
 | بخش | گزارش و کد |
 |---|---|
 | فاز ۱، شناخت داده و انتخاب سؤال | [گزارش فاز ۱](reports/phase1.pdf) · [ده سؤال پروژه](PROJECT_CARD.md) · [کد ممیزی داده](src/audit.py) |
 | فاز ۲، استخراج ویژگی و کشف الگو | [گزارش فاز ۲](reports/phase2.pdf) · [روش اجرا، شکل‌ها و جدول‌ها](reports/phase2/README.md) · [کد اجرای تحلیل](src/run_phase2.py) |
 | شواهد تکمیلی برای تعیین دامنه | [اعتبار الگوها](reports/phase2/validity/report-fa.md) · [کفایت داده](reports/phase2/adequacy/report-fa.md) · [آزمایش هفت و دو گروه](reports/feasibility/report-fa.md) |
-| دامنهٔ منتخب برای ادامه | [هدف سه‌گروهی](CURRENT_GOAL.md) · [ارزیابی سه‌ژانری](reports/feasibility-three/report-fa.md) · [اثر وزن‌دهی](reports/feasibility-balanced/report-fa.md) |
+| فاز ۳، مدل‌سازی هفت‌ژانری | [گزارش](reports/phase3.pdf) · [روش بازتولید و نتایج](reports/phase3/README.md) · [اجرای مدل‌ها](src/phase3/run.py) |
 
 نتایج تکمیلی از دادهٔ توسعه به دست آمده‌اند. برای بازتولید، پس از دریافت داده و نصب وابستگی‌ها با `python -m pip install -r requirements.txt`، مراحل آماده‌سازی زیر و سپس [دستورهای فاز ۲](reports/phase2/README.md) را اجرا کنید. استفاده از ابزار هوش مصنوعی در [توضیحات روش کار](AI_USAGE.md) ثبت شده است.
 
