@@ -1,0 +1,902 @@
+{
+ ".gitignore": [
+  ".gitignore",
+  "5d0ab5777f90d0813fb049ebfd69666e8e7d72a7e5e53d03b6e04efdc33ced8b"
+ ],
+ "AI_USAGE.md": [
+  "AI_USAGE.md",
+  "d74f6359d87ae854e8a69cf20689d47e96810cdda53b2730d8c6d4ca3e023a4f"
+ ],
+ "CURRENT_GOAL.md": [
+  "Shared/CURRENT_GOAL.md",
+  "e2ee22756f535344ec064d172f3d7f1b72c02444b987491898cb7183b9fc93b7"
+ ],
+ "OBJECTIVE_AMENDMENT.md": [
+  "Phase-2/OBJECTIVE_AMENDMENT.md",
+  "4c09bdc600e207bebfbb72513e365f5d9cf5b03c42fbf6c6a7b18c0ff6e5a44f"
+ ],
+ "PROJECT_CARD.md": [
+  "Phase-1/PROJECT_CARD.md",
+  "66618975bac7ab200b99fab9e687402e9b4118568a8b68d34c4ee6e6c41d943f"
+ ],
+ "README.md": [
+  "Shared/README.md",
+  "8ca219e26f8497fccd0581f9a7bd08f8ca56d6a3ee2f6217da66d9f8adb68553"
+ ],
+ "reports/cohort_feasibility/cohort_sensitivity.csv": [
+  "Phase-2/Supporting-Analyses/cohort_feasibility/cohort_sensitivity.csv",
+  "5783afb3f1aa3bec822c741a1dcc6c4ed7f5aa5e261f9fc6324ad60db9889989"
+ ],
+ "reports/cohort_feasibility/cohort_stages.csv": [
+  "Phase-2/Supporting-Analyses/cohort_feasibility/cohort_stages.csv",
+  "0737ed4b39c1ae07d582d7244297b79c4e44eea2c618f2a1f9a0b6af96a35403"
+ ],
+ "reports/cohort_feasibility/report-fa.md": [
+  "Phase-2/Supporting-Analyses/cohort_feasibility/report-fa.md",
+  "729cda6b68abb1407da2f558066acb6e9a3fc806ddb2879d9d29723a1faa2f10"
+ ],
+ "reports/feasibility-balanced/all_confusion.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_confusion.csv",
+  "168da462b9cdc334ed338c1f9ad5cd16fe23691ac72d57b34e3b8d8321e12c78"
+ ],
+ "reports/feasibility-balanced/all_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_fit_diagnostics.csv",
+  "992d472c47927adbfc1f9ac3ae1281fc3c29db46de7fe4789a8afd0e7a8a3348"
+ ],
+ "reports/feasibility-balanced/all_fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_fold_metrics.csv",
+  "4c4f4d44073148eee999e115ff142da3e3d86b94993b24ec29dc6c3c73240fa2"
+ ],
+ "reports/feasibility-balanced/all_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_metrics.csv",
+  "5b8f03ab157d244b014157ce0b870395abcd9cba0c0d64f8b27444983ac12846"
+ ],
+ "reports/feasibility-balanced/all_paired_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_paired_genre.csv",
+  "27e95f6cc493061f78a6ad059c411db771193cf1ba598e74bb881d1f7074acff"
+ ],
+ "reports/feasibility-balanced/all_paired_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_paired_metrics.csv",
+  "4c41b6cadbc99c9e6d0b0b675011eefa3b2f0c90aee53cf524773b761c876969"
+ ],
+ "reports/feasibility-balanced/all_per_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_per_genre.csv",
+  "66ab5c6d9b3b667de24cca587336cb5298acea0845813ef36f3c280106dfea27"
+ ],
+ "reports/feasibility-balanced/all_training_weights.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/all_training_weights.csv",
+  "ad450bdc62a8d0a1c2a30024444dc46dbfa9065e83c8d9e4cfe141ed1a34d286"
+ ],
+ "reports/feasibility-balanced/balance_effect.png": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/balance_effect.png",
+  "ed8da58615219ad97b0eb1a8dbaac1c5e1412d67c0f7a755207f377401370ec0"
+ ],
+ "reports/feasibility-balanced/manifest.json": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/manifest.json",
+  "2ad63f55a4742d613e36b60dc325d83550b6839817e21e9c0757b18740621f94"
+ ],
+ "reports/feasibility-balanced/protocol.json": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/protocol.json",
+  "e7746b7adc9f9b10e6e4d6857315b4d8c56e6c1bdfd9596b944336bc926d2cea"
+ ],
+ "reports/feasibility-balanced/report-fa.md": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/report-fa.md",
+  "376917f1d83965431ccbe470c29ae5a4a00f70ae910e01777eee363b4bb17648"
+ ],
+ "reports/feasibility-balanced/thriller_input_confusion.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_confusion.csv",
+  "468cea9af813a531f262629c06260e9986233b1cc0b8af4c0e81f7dcb9f7b4b2"
+ ],
+ "reports/feasibility-balanced/thriller_input_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_fit_diagnostics.csv",
+  "277bee94002acd57a2fda794dd7a261a727d58bf9c533b814588f7bbb9e3efa5"
+ ],
+ "reports/feasibility-balanced/thriller_input_fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_fold_metrics.csv",
+  "b3c4d7d3f9a4245e8d98d6cf60dc2c53afbe9481aa945337f2eb2b6fac9573ac"
+ ],
+ "reports/feasibility-balanced/thriller_input_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_metrics.csv",
+  "ad095d92c4eb80e48cd9121925deae8b5044e34bccb6384f3d20e78002ae9240"
+ ],
+ "reports/feasibility-balanced/thriller_input_paired_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_paired_genre.csv",
+  "6cea13b97811820ce4cf562e93caec17ba7cd275cbde5de034e9684924b47a77"
+ ],
+ "reports/feasibility-balanced/thriller_input_paired_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_paired_metrics.csv",
+  "92bac311cc78fabe4219e301a4471c2ebf1126445b30e54e99125c59a9905128"
+ ],
+ "reports/feasibility-balanced/thriller_input_per_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_per_genre.csv",
+  "a2381edd034aca8b4c208d78192c0721e3bba5c1641e7ffd5e01b6ffd8eef8fe"
+ ],
+ "reports/feasibility-balanced/thriller_input_training_weights.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-balanced/thriller_input_training_weights.csv",
+  "16ac139681d4c0884fc8ab298572d4b3f235066721978087d43fe8e6a9bccf5d"
+ ],
+ "reports/feasibility-fa.md": [
+  "Phase-2/Supporting-Analyses/feasibility-fa.md",
+  "e677aa864466b4cccecec55fb1edeff8807be11558afe02bcbf580cd0a58f3db"
+ ],
+ "reports/feasibility-three/all_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_fit_diagnostics.csv",
+  "acfd3a9529b77d8639ee014f36113ddb6d18084c01223c88f2abce4ce4c3b0e2"
+ ],
+ "reports/feasibility-three/all_fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_fold_metrics.csv",
+  "707737286a68b7e1f676c44b093c7ed07ba19987a769ce438939ffcf68a42129"
+ ],
+ "reports/feasibility-three/all_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_metrics.csv",
+  "5cba170e498077f72dc62ca25fb525234d3b047a694e4f4bd855b2df8da906e8"
+ ],
+ "reports/feasibility-three/all_paired_intervals.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_paired_intervals.csv",
+  "5a7dc15ab1ec316f5fb6fbc4ac2d3a1345e1ebc806cdc3f89298cf7c2ec9b474"
+ ],
+ "reports/feasibility-three/all_per_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_per_genre.csv",
+  "9da209b3823ec9eb07baf4f7dbf1f8c7feb3f7deaf75d4e31d2aa3935500eeba"
+ ],
+ "reports/feasibility-three/all_population.json": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_population.json",
+  "ef1208fc7cd08534a6c883162af49af49baab0269873c618baedef80e31ec05c"
+ ],
+ "reports/feasibility-three/all_support.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/all_support.csv",
+  "24c2906027fc978f0f09578f93043a39cd36a85a18c90ab9ce024aada5acc803"
+ ],
+ "reports/feasibility-three/decision.json": [
+  "Phase-2/Supporting-Analyses/feasibility-three/decision.json",
+  "18bc5e5113b15264c23e72024fed81ae3b12bf2dd7e6d7c1b50f1ca63d65caf8"
+ ],
+ "reports/feasibility-three/manifest.json": [
+  "Phase-2/Supporting-Analyses/feasibility-three/manifest.json",
+  "1161387f7b3ab9d680c37f1eb9ef2ed03727a34e3a0973b36ab231a4e1d32076"
+ ],
+ "reports/feasibility-three/protocol.json": [
+  "Phase-2/Supporting-Analyses/feasibility-three/protocol.json",
+  "82c010027024cef916694baeba23c71a3e1d3ce291506d2f3d57e4f9649b480b"
+ ],
+ "reports/feasibility-three/report-fa.md": [
+  "Phase-2/Supporting-Analyses/feasibility-three/report-fa.md",
+  "504a0043cc1c66ce5d4458aa1080366e7256b8ad974e01229ade32e7aa0817f7"
+ ],
+ "reports/feasibility-three/thriller_input_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_fit_diagnostics.csv",
+  "4c8f81bc12fff5a273400c6e4d1a83b4018f4041b5a589baf7c70f010ca75307"
+ ],
+ "reports/feasibility-three/thriller_input_fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_fold_metrics.csv",
+  "a88d22dadbfe06c001c7939c560a034890e71abd49fea0d9d7fbe8d1c51d36e6"
+ ],
+ "reports/feasibility-three/thriller_input_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_metrics.csv",
+  "57a75fb731a0b5ab3405a5641d9b4fb3605689ddf249b17b6ff03e2209e82313"
+ ],
+ "reports/feasibility-three/thriller_input_paired_intervals.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_paired_intervals.csv",
+  "aa2a045be82157caeb73c3253d6b0c618b019d01ee03993286741014527f90fe"
+ ],
+ "reports/feasibility-three/thriller_input_per_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_per_genre.csv",
+  "b47ee177917cda44344c8e4aea0c7163feee89574d790a9dc8b7adf89e3218da"
+ ],
+ "reports/feasibility-three/thriller_input_population.json": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_population.json",
+  "f5a1b91a44db9881ef5d46502f94e9dca515c4ab8eeb83fe83dbcb6c141d1a7a"
+ ],
+ "reports/feasibility-three/thriller_input_support.csv": [
+  "Phase-2/Supporting-Analyses/feasibility-three/thriller_input_support.csv",
+  "cb8b4a8fc2f56414015bc145361d6e7cbe9f4cc6af56591fea33fbc53098cd7e"
+ ],
+ "reports/feasibility/book_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/book_fit_diagnostics.csv",
+  "c81f7a0f424daaee1e69ffb4c8c94fafdd8252cfa03a57d6a9271c9762bd61bd"
+ ],
+ "reports/feasibility/book_support.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/book_support.csv",
+  "962882bc643f9329c8c94cbfdf375cdbfe396214a1bf6384bb1705429081b578"
+ ],
+ "reports/feasibility/common_cv_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_cv_fit_diagnostics.csv",
+  "29ba1491a62ace8c0be1ee8c157682a452346252d3558b21f3656e3fcb8d16b5"
+ ],
+ "reports/feasibility/common_cv_fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_cv_fold_metrics.csv",
+  "a31a82861b32da13494c2437f7003b34cc4a5a66089bdc7b33b829f98d5a937e"
+ ],
+ "reports/feasibility/common_cv_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_cv_metrics.csv",
+  "503c260798ab642f3eb28b531e4067eb3872291132fefc1531ce0b78572830dc"
+ ],
+ "reports/feasibility/common_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_fit_diagnostics.csv",
+  "1a5abf27513e296af9e09715eafb4a1d76083c34ebfb49ccb6b4b234f2fab64a"
+ ],
+ "reports/feasibility/common_followup_protocol.json": [
+  "Phase-2/Supporting-Analyses/feasibility/common_followup_protocol.json",
+  "a485e65d4b83f7077384a2a06cb4cab61a0772761f47ea72802cd41b9ca89769"
+ ],
+ "reports/feasibility/common_model_terms.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_model_terms.csv",
+  "6cdd19b5a0f26d37122a45e58b1b0056487cb6dec78486906452a34a26ada8f3"
+ ],
+ "reports/feasibility/common_similarity.json": [
+  "Phase-2/Supporting-Analyses/feasibility/common_similarity.json",
+  "71d74f29cdf61049656932f77ef6bc4e98654bb6f19d819f5d176a5098039d7b"
+ ],
+ "reports/feasibility/common_similarity_sensitivity.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/common_similarity_sensitivity.csv",
+  "65d8a084d8b934c65cbb4e29960679167532612a8a87097dfe2ac5890187a31b"
+ ],
+ "reports/feasibility/common_support.json": [
+  "Phase-2/Supporting-Analyses/feasibility/common_support.json",
+  "0b218f0f05ec5d7288ca6452a94448bb178f9110c4bbd35c147d14debc21ebea"
+ ],
+ "reports/feasibility/confusion.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/confusion.csv",
+  "b8d1e1ffa7e6b8c197f179685fd7473ec99eb4a8b32158ae03ebc6159c97f5b9"
+ ],
+ "reports/feasibility/decision.json": [
+  "Phase-2/Supporting-Analyses/feasibility/decision.json",
+  "128c5a9bf555194169dc33de9cf76754e0adbe187bc65acc574664d5dfa0b56e"
+ ],
+ "reports/feasibility/feasibility.png": [
+  "Phase-2/Supporting-Analyses/feasibility/feasibility.png",
+  "f3c480199c8f00c2a76f826983cec5a5cc2b85dc1c638110dd4631202e707dc0"
+ ],
+ "reports/feasibility/fold_metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/fold_metrics.csv",
+  "1f6b0dd62b6c39072467386d2d2a17d5239d533a3c30a1ff56c71cb167cd020a"
+ ],
+ "reports/feasibility/manifest.json": [
+  "Phase-2/Supporting-Analyses/feasibility/manifest.json",
+  "86eec51fcaf3291bf82c8983218d03cc2d499258776581fbb83df5ac5409c0cd"
+ ],
+ "reports/feasibility/metrics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/metrics.csv",
+  "966fc676e7047c1a22d278e8edc46d28849667a93788e2e5269dc36ff4a2b6a0"
+ ],
+ "reports/feasibility/paired_intervals.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/paired_intervals.csv",
+  "409eeca31f6b614169cc9bce2a704fe2e617c1ad34fb2066bfc3fa868d9a155b"
+ ],
+ "reports/feasibility/per_genre.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/per_genre.csv",
+  "b22d87a2f0c03453e3039f27fe94f3f0285b91a1aa968f8a9f90e627cdece9be"
+ ],
+ "reports/feasibility/protocol.json": [
+  "Phase-2/Supporting-Analyses/feasibility/protocol.json",
+  "87e85f001fdfc7afe33ebd07210ad704a61351e60baff5c981a9345b0bfcbd0a"
+ ],
+ "reports/feasibility/report-fa.md": [
+  "Phase-2/Supporting-Analyses/feasibility/report-fa.md",
+  "37c0251a0976dbd6c08c58997f5455cfaa82a7738a9f3baba93306f0c46167b7"
+ ],
+ "reports/feasibility/user_fit_diagnostics.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/user_fit_diagnostics.csv",
+  "b2c8323bbf84598459c0a3c83e730f08de7adaf73e09fc43999c6e11f1a88184"
+ ],
+ "reports/feasibility/user_support.csv": [
+  "Phase-2/Supporting-Analyses/feasibility/user_support.csv",
+  "757498595a4537764401392512a67392a25afdf6369bcbfea9f07235664f5607"
+ ],
+ "reports/genre_preference/diagnostic_threshold_grid.csv": [
+  "Phase-2/Supporting-Analyses/genre_preference/diagnostic_threshold_grid.csv",
+  "93d7ad3659d16fdf7e81a812b2ded430207df4b16b5975c4355d2698a241460d"
+ ],
+ "reports/genre_preference/genre_share_and_ratings.png": [
+  "Phase-2/Supporting-Analyses/genre_preference/genre_share_and_ratings.png",
+  "384b2ce99089d3a7373fa402e8f0bd86d4dd7446a597027a28eeb6efc18ee5df"
+ ],
+ "reports/genre_preference/genre_support.png": [
+  "Phase-2/Supporting-Analyses/genre_preference/genre_support.png",
+  "5551cffbb0b1b529487d20b97325133d32ef7c09781eee2419517d957ea829ad"
+ ],
+ "reports/genre_preference/rating_by_count.csv": [
+  "Phase-2/Supporting-Analyses/genre_preference/rating_by_count.csv",
+  "c75cae6bbd9b01b5e1c0663cd5c22c0153bf63fc0996332c1b4936a7b9d792dd"
+ ],
+ "reports/genre_preference/rating_by_share.csv": [
+  "Phase-2/Supporting-Analyses/genre_preference/rating_by_share.csv",
+  "0c374ef703f55de9599d9aa7af20af73d9cd8c70f5be617b92363e5183204de5"
+ ],
+ "reports/genre_preference/ratings_and_repetition.png": [
+  "Phase-2/Supporting-Analyses/genre_preference/ratings_and_repetition.png",
+  "215345acf141988315c191b6bb9bd890b5e9c3bcd2cb49649d1b61ccf8e27315"
+ ],
+ "reports/genre_preference/report-fa.md": [
+  "Phase-2/Supporting-Analyses/genre_preference/report-fa.md",
+  "8c816fdf0d632d48c49f8bfaa8137736a43c99b6a11e82f501026785026f3b14"
+ ],
+ "reports/genre_preference/satisfaction_and_continuity.png": [
+  "Phase-2/Supporting-Analyses/genre_preference/satisfaction_and_continuity.png",
+  "3c4d94ee999767e0a826f26515cfdfe17461254ac4ba607852c9ca7c4f19e54a"
+ ],
+ "reports/genre_preference/summary.json": [
+  "Phase-2/Supporting-Analyses/genre_preference/summary.json",
+  "93f9466f87e6e8c9be5fa0ed540cd0981a8349667df6828da3a613b3e1f95606"
+ ],
+ "reports/phase1-fa.md": [
+  "Phase-1/Notes/phase1-fa.md",
+  "93f32e178f303bc881628e8ae7cfefe546edd14012ca352fb46ba60437e5e1db"
+ ],
+ "reports/phase1.pdf": [
+  "Phase-1/phase1.pdf",
+  "c3408d16c83f863c57fbf7331c5d17dd76b6a374e69390d560cf94be3f74b7f8"
+ ],
+ "reports/phase2.pdf": [
+  "Phase-2/phase2.pdf",
+  "f24422b701ae43c84decc3d4b95e6b51f61b1a16d5b5df0e9ceaa9954f4102a1"
+ ],
+ "reports/phase2/README.md": [
+  "Phase-2/Results/README.md",
+  "69df4df36fe39ea7c01c758d7aa88f81071a8d5bc3ef80f9e3ad9864b973fff7"
+ ],
+ "reports/phase2/adequacy/capacity.csv": [
+  "Phase-2/Results/adequacy/capacity.csv",
+  "ecadd39d6d50dcdaa94b544ebede39df2627f6d08ccaea8d362ad51fdcfb34bc"
+ ],
+ "reports/phase2/adequacy/manifest.json": [
+  "Phase-2/Results/adequacy/manifest.json",
+  "77cbcd26988866f6c5dcb4abff97028fd570b3005243d24bf683cf1801828b14"
+ ],
+ "reports/phase2/adequacy/report-fa.md": [
+  "Phase-2/Results/adequacy/report-fa.md",
+  "b04711856d7a87c5548cfedd9e8f8d3af0f71f880ec1786c9a797473ba384c66"
+ ],
+ "reports/phase2/completion_manifest.json": [
+  "Phase-2/Results/completion_manifest.json",
+  "d7a70ccdf3313e17d6b795a115f5020798930a1fa455d44931b8b730ae3477c9"
+ ],
+ "reports/phase2/data-v1-fa.md": [
+  "Phase-2/Results/data-v1-fa.md",
+  "593a70ad33de25c9bcdad023b24f100ff35731e908809f6991d1f46287a92be7"
+ ],
+ "reports/phase2/data_dictionary.md": [
+  "Phase-2/Results/data_dictionary.md",
+  "11e0be0df56ae7af3433a51c7baa3635deb41fdbed6b630961a2f7b4f8e0c6ea"
+ ],
+ "reports/phase2/data_v1_counts.csv": [
+  "Phase-2/Results/data_v1_counts.csv",
+  "09fcc8e9459eaf8088c1d181f6d63a9dab470db7e7ddeb99c7573266e5cb5ba5"
+ ],
+ "reports/phase2/data_v1_manifest.json": [
+  "Phase-2/Results/data_v1_manifest.json",
+  "7945002e0e0885a3e95aabf1d787ca56ec0671031b31ca926cab2e42752bcc54"
+ ],
+ "reports/phase2/data_v1_rules.json": [
+  "Phase-2/Results/data_v1_rules.json",
+  "265c1d306216354f05e7482d5025d8d4e9ff490f28db4b162ff12dcca2c8b60e"
+ ],
+ "reports/phase2/patterns/cluster_association.csv": [
+  "Phase-2/Results/patterns/cluster_association.csv",
+  "693c310f75f730ee7af340e14e36a35f49a69cecaf0f3f437e38eec065d53a3c"
+ ],
+ "reports/phase2/patterns/cluster_by_book_genre.csv": [
+  "Phase-2/Results/patterns/cluster_by_book_genre.csv",
+  "55be6271d7062341fb9f25f37d8300c30beea8eb9ca79098253f114e29387826"
+ ],
+ "reports/phase2/patterns/cluster_by_length.csv": [
+  "Phase-2/Results/patterns/cluster_by_length.csv",
+  "fb09a03861c241f5a4a56e098c95d41adfa11f310986ceb19fadd4d8a8986275"
+ ],
+ "reports/phase2/patterns/cluster_by_preference.csv": [
+  "Phase-2/Results/patterns/cluster_by_preference.csv",
+  "acf9b765048bc18dfe65af20f7ca4bc7469780237e7a3baca3ac8a79e478108d"
+ ],
+ "reports/phase2/patterns/cluster_profiles.csv": [
+  "Phase-2/Results/patterns/cluster_profiles.csv",
+  "3b2bddf6cc0242376b3d53766b015b48bf45ab1265923e4366d83d4bdaad447a"
+ ],
+ "reports/phase2/patterns/cluster_selection.csv": [
+  "Phase-2/Results/patterns/cluster_selection.csv",
+  "282213caa6636bc0b0476e44b7b30ea9328999024a3d2da597ab8e53c3891439"
+ ],
+ "reports/phase2/patterns/cluster_selection.png": [
+  "Phase-2/Results/patterns/cluster_selection.png",
+  "e6c10be46c85009df1d4738ab5f20a854cbb3da0e29033fdf942efdb7aec9b5c"
+ ],
+ "reports/phase2/patterns/cluster_stability.csv": [
+  "Phase-2/Results/patterns/cluster_stability.csv",
+  "4b7dd4542e3e36aacb53371cf0b2b40099e03ea46ababf31fbe6134ad3270a10"
+ ],
+ "reports/phase2/patterns/cluster_terms.csv": [
+  "Phase-2/Results/patterns/cluster_terms.csv",
+  "ce879e57ff38acc22dc5ee4850b93a7db83ebd8d17906da9825ecaf981df85e3"
+ ],
+ "reports/phase2/patterns/clusters_and_length.png": [
+  "Phase-2/Results/patterns/clusters_and_length.png",
+  "d49c30f30ff008f5a0d79b3543a6db8c45f2157f8b463844ca5bc73e2b6902e8"
+ ],
+ "reports/phase2/patterns/common_genre_contrasts.png": [
+  "Phase-2/Results/patterns/common_genre_contrasts.png",
+  "64b0b3ec4045cd3a06174f8000c65282a36919713adfba1f953d64cd658c2e54"
+ ],
+ "reports/phase2/patterns/conditional_association.png": [
+  "Phase-2/Results/patterns/conditional_association.png",
+  "df227e59db67c47f4966db065227bfb488115c6d449581b458835141daa5b649"
+ ],
+ "reports/phase2/patterns/context_correlations.csv": [
+  "Phase-2/Results/patterns/context_correlations.csv",
+  "c53566c56ce6b7a62846f5dbe4b64710f65d9e1c5d9ff61f6d05ae3368877611"
+ ],
+ "reports/phase2/patterns/context_distributions.csv": [
+  "Phase-2/Results/patterns/context_distributions.csv",
+  "4e722af520774360e73d7749d2c29625afecc9a227b174a6cb6a2c6620244db5"
+ ],
+ "reports/phase2/patterns/distinctive_terms.csv": [
+  "Phase-2/Results/patterns/distinctive_terms.csv",
+  "b4a7fcd7dbe2f1bf63c1fecf41d8e26fe42a1b1d055c962814ecd54b8cdae40f"
+ ],
+ "reports/phase2/patterns/interpretation.json": [
+  "Phase-2/Results/patterns/interpretation.json",
+  "1725cea8dc72746d37f1e36931a142059670e2fbc861913c4f6fb6d288c96137"
+ ],
+ "reports/phase2/patterns/label_retention.png": [
+  "Phase-2/Results/patterns/label_retention.png",
+  "846f1a0e1791a148adb12ddb8144239fe99a992d37ed920f629f03d3a0ac37d5"
+ ],
+ "reports/phase2/patterns/label_sensitivity.csv": [
+  "Phase-2/Results/patterns/label_sensitivity.csv",
+  "dbe7899e52d267ef6f76d656d2f46de34d78e8e997707f59bdb3c2da16d1a6da"
+ ],
+ "reports/phase2/patterns/lexical_support.csv": [
+  "Phase-2/Results/patterns/lexical_support.csv",
+  "e51395cc25300efd3c458444e2b211f242faae9f97503f2c3c550f788e5e53b0"
+ ],
+ "reports/phase2/patterns/metadata_coverage.csv": [
+  "Phase-2/Results/patterns/metadata_coverage.csv",
+  "ab0bd3d4b7d41abecbdd97829b6e20e8e0974ca30069bcb7b18140942c6b4c7e"
+ ],
+ "reports/phase2/patterns/rating_and_length.csv": [
+  "Phase-2/Results/patterns/rating_and_length.csv",
+  "dcf5c7f0ce859e092d8af7527344d50fc521ef0a0c02bf0494c30efc726dc6a2"
+ ],
+ "reports/phase2/patterns/repeatability.png": [
+  "Phase-2/Results/patterns/repeatability.png",
+  "cea8690645802056bd4d522677cfd1185275d0d972ff0a4092fb7d65521934b0"
+ ],
+ "reports/phase2/patterns/representation.json": [
+  "Phase-2/Results/patterns/representation.json",
+  "1dcfdd6c7d1dc989806c182b0bafd02225ca2874506c4817c5ea0e48bac35307"
+ ],
+ "reports/phase2/patterns/review_repeatability.csv": [
+  "Phase-2/Results/patterns/review_repeatability.csv",
+  "3a313234831409744ac829724ef1140379491748dd0b80a72eb670fc828039d2"
+ ],
+ "reports/phase2/patterns/structured_parameters.json": [
+  "Phase-2/Results/patterns/structured_parameters.json",
+  "4c990641dfb9ea1699fbbf688655d417003db31019b7cb089f94eeb15c3a8b98"
+ ],
+ "reports/phase2/patterns/style_cluster_profiles.csv": [
+  "Phase-2/Results/patterns/style_cluster_profiles.csv",
+  "8c997d61a2747ee409f75cabb5426549810fe2eaa26a99ea8f11f991e291985b"
+ ],
+ "reports/phase2/patterns/style_cluster_selection.csv": [
+  "Phase-2/Results/patterns/style_cluster_selection.csv",
+  "22657de9e49da8a03ec04a4374b8c669aec8c2b736f5dc0ef207e9f6f0258bab"
+ ],
+ "reports/phase2/patterns/style_parameters.csv": [
+  "Phase-2/Results/patterns/style_parameters.csv",
+  "8278881abddde7d012e2891732995ebf0dd6357bbdf7033c46fbcf9f5485c993"
+ ],
+ "reports/phase2/patterns/style_redundancy.csv": [
+  "Phase-2/Results/patterns/style_redundancy.csv",
+  "de177b54256f38093345c1ef2d07b18d6ec68f1e123425dacf25063d1d9208e5"
+ ],
+ "reports/phase2/patterns/style_support.csv": [
+  "Phase-2/Results/patterns/style_support.csv",
+  "8d415a6d3bbba5aab67de549c29d72c8ce444ec840b18cffcb2e8e9deebf09b4"
+ ],
+ "reports/phase2/patterns/targeted_common_contrasts.csv": [
+  "Phase-2/Results/patterns/targeted_common_contrasts.csv",
+  "728dd16cc6fe78202884d1d03f2cf4908437119b13f9706f31f681604cde5a7f"
+ ],
+ "reports/phase2/patterns/targeted_common_style.csv": [
+  "Phase-2/Results/patterns/targeted_common_style.csv",
+  "97def994318050b58a50678c8987a6ec7c12c10d800d50994965211c6a168112"
+ ],
+ "reports/phase2/patterns/targeted_common_terms.csv": [
+  "Phase-2/Results/patterns/targeted_common_terms.csv",
+  "bfebde09b280eb5e8cfe1dc21fc9b7611292cc84ccc9b1404e2bb6f42f22d0ae"
+ ],
+ "reports/phase2/patterns/text_quality.json": [
+  "Phase-2/Results/patterns/text_quality.json",
+  "3650ba7c176417cdc165e6aa026ff5864e2873bba535cda7db6a4258d49b75e5"
+ ],
+ "reports/phase2/patterns/user_contrasts.csv": [
+  "Phase-2/Results/patterns/user_contrasts.csv",
+  "5aecdb134b6b2eebc9fe545cbff13d8404d26f1bdb0262a4eadf4688bed76e17"
+ ],
+ "reports/phase2/report-fa.md": [
+  "Phase-2/Results/report-fa.md",
+  "a690ec55a9ce6c0990552ae43f54feb0236b627ecd97de2055e11836a6d6e89e"
+ ],
+ "reports/phase2/style-v1/group_style.csv": [
+  "Phase-2/Results/style-v1/group_style.csv",
+  "d6a9929670e3e44595c1a3661934174c084546dc74cf202748b27804df3ff73c"
+ ],
+ "reports/phase2/style-v1/measurement.json": [
+  "Phase-2/Results/style-v1/measurement.json",
+  "1e95b010f98302b242cab6b8bd5955a56503a2e125c1de2e0ec4566222549e2c"
+ ],
+ "reports/phase2/style-v1/report-fa.md": [
+  "Phase-2/Results/style-v1/report-fa.md",
+  "acd5beba409db157a96729ad2660b6d731b76f7a189f227f620f4fd2146cddd9"
+ ],
+ "reports/phase2/style-v1/review_reference.csv": [
+  "Phase-2/Results/style-v1/review_reference.csv",
+  "e5413e2545bca11b45c93d33b5a6f93363b8905a9d0f4c96f7a617ff376c8d9c"
+ ],
+ "reports/phase2/style-v1/sentence_annotations.csv": [
+  "Phase-2/Results/style-v1/sentence_annotations.csv",
+  "ab91d068db586706185492670fbacd7c0259d5b8fa5ca32e8ec198e324ce6a5b"
+ ],
+ "reports/phase2/style-v1/style_correlations.csv": [
+  "Phase-2/Results/style-v1/style_correlations.csv",
+  "24b52579539a2bfe1ec00d51bc56b0894e77849657193ed40339546a85f13ac3"
+ ],
+ "reports/phase2/style-v1/user_style_intervals.png": [
+  "Phase-2/Results/style-v1/user_style_intervals.png",
+  "4b82f08f37bf79c4451fae394de87798dcdd7868a765c0ee7f68ce62efe16156"
+ ],
+ "reports/phase2/validity/book_sensitivity.csv": [
+  "Phase-2/Results/validity/book_sensitivity.csv",
+  "335666bcf0b819cc8fe5472c6b9ccb29cefba5dd4f8533f3696d9139961e2e61"
+ ],
+ "reports/phase2/validity/cluster_evidence.json": [
+  "Phase-2/Results/validity/cluster_evidence.json",
+  "040301800f9ae5382003a0d9f51197323f8df1aedd994c5bc3ca5b2f6e4e02cd"
+ ],
+ "reports/phase2/validity/common_style_evidence.csv": [
+  "Phase-2/Results/validity/common_style_evidence.csv",
+  "8614197b80aead18c802750e497ee2501d40fbbb7e9883ba50cac3a8eaacd1fa"
+ ],
+ "reports/phase2/validity/discovery_summary.csv": [
+  "Phase-2/Results/validity/discovery_summary.csv",
+  "3e4184b62d47aac823da92a3071a270f330bc28ba5d1afa429e57dc41fe11e6a"
+ ],
+ "reports/phase2/validity/discovery_words.csv": [
+  "Phase-2/Results/validity/discovery_words.csv",
+  "c7a28b4f6d49583d5dcc0690c2f5e02ed216151ed484c68aed4c9ce9c3b0a810"
+ ],
+ "reports/phase2/validity/indicator_evidence.csv": [
+  "Phase-2/Results/validity/indicator_evidence.csv",
+  "f4e8818ae59ebf40cbb2fe66ee053c3ef9f6afd282b2352c51bee35d9b7eee1a"
+ ],
+ "reports/phase2/validity/manifest.json": [
+  "Phase-2/Results/validity/manifest.json",
+  "2c08e424c62e15fefa80cd7e2742ddb15c77a78d702cdfb0be745fee074790ac"
+ ],
+ "reports/phase2/validity/observed_patterns.png": [
+  "Phase-2/Results/validity/observed_patterns.png",
+  "c712be2685db8c7eac420574f9eda7ec4a8d7f99c28b2a3aa38bcf2e89dd532c"
+ ],
+ "reports/phase2/validity/protocol.json": [
+  "Phase-2/Results/validity/protocol.json",
+  "f723612c78876c275293aefd4bde65ddcd501d1e6d5eb2c446f46bc036201297"
+ ],
+ "reports/phase2/validity/report-fa.md": [
+  "Phase-2/Results/validity/report-fa.md",
+  "6fb66fabf66e2673af993129b826276627faf4a6e9c118cd63c3db9084edc03c"
+ ],
+ "reports/phase2/validity/word_replication.csv": [
+  "Phase-2/Results/validity/word_replication.csv",
+  "25338c51be25060fbad12c0440449f3760bfab569de076ca1ee324afc304b201"
+ ],
+ "reports/phase2/writing-style-fa.md": [
+  "Phase-2/Results/writing-style-fa.md",
+  "d00bc12de0ab031e7d1f70ddf2230c835553bf8ec2f30e142b402415d95ee62b"
+ ],
+ "reports/phase3.pdf": [
+  "Phase-3/phase3.pdf",
+  "ab4865f5dbe376cdfa73bcd430c2d95ee9872103dfa6b3c8915fadb878a748d9"
+ ],
+ "reports/phase3/README.md": [
+  "Phase-3/Results/README.md",
+  "5176fb1349572d9bccf8474bfec9b3f2d97afaa2fb44d325c83bfe524935acc8"
+ ],
+ "reports/phase3/benchmark/audit.csv": [
+  "Phase-3/Results/benchmark/audit.csv",
+  "5a613218559476c75bfaeaddc7d6b2f7f21123230a4ff5db132dc4f1be748029"
+ ],
+ "reports/phase3/benchmark/classes.csv": [
+  "Phase-3/Results/benchmark/classes.csv",
+  "ef816e60eead49f7a22edf7f71ee4bc2f1bea7a116764623668794c89c9319f0"
+ ],
+ "reports/phase3/benchmark/confusion.csv": [
+  "Phase-3/Results/benchmark/confusion.csv",
+  "11b587bb9371355b75506c64042a3f783099d5db8a34b60ab69524dbb37f31d6"
+ ],
+ "reports/phase3/benchmark/deep-tune_inner_summary.csv": [
+  "Phase-3/Results/benchmark/deep-tune_inner_summary.csv",
+  "8265465d57fc9a81299f7468e5655d79c7ae3ff9c2a617b9ad85fc8d1ee2e2df"
+ ],
+ "reports/phase3/benchmark/folds.csv": [
+  "Phase-3/Results/benchmark/folds.csv",
+  "d883bebfa4c8747d14382df00e7582f918363b2870ad83e1a8ac718f9eaf9ae0"
+ ],
+ "reports/phase3/benchmark/internal.csv": [
+  "Phase-3/Results/benchmark/internal.csv",
+  "f0634522546933e2978416e173db837bf41bbad9993e461b4fa017945ea1aa32"
+ ],
+ "reports/phase3/benchmark/review-fusion_classes.csv": [
+  "Phase-3/Results/benchmark/review-fusion_classes.csv",
+  "2a0437ce4b9772bd816c03a7443017e8a4b71df8a38cd6c0ee820cf56d034135"
+ ],
+ "reports/phase3/benchmark/review-fusion_summary.csv": [
+  "Phase-3/Results/benchmark/review-fusion_summary.csv",
+  "ed5ba940ef698b9c414ac3b3c385d2750bdefdf7f2f3bfdcc6ed406ab1c9a050"
+ ],
+ "reports/phase3/benchmark/review-models_summary.csv": [
+  "Phase-3/Results/benchmark/review-models_summary.csv",
+  "8ee6335dc31212d5f6f65011eae5f45e7531f92393726462332da831cd66d4c8"
+ ],
+ "reports/phase3/benchmark/summary.csv": [
+  "Phase-3/Results/benchmark/summary.csv",
+  "8a38d565ad7265ae38cce44f3983c43066a57cdf6e1bdb9f1b4a3ff432912a9c"
+ ],
+ "reports/phase3/benchmark/svm-capacity_summary.csv": [
+  "Phase-3/Results/benchmark/svm-capacity_summary.csv",
+  "206abeb56228dd79cbda1a2192084048eb788691b11c6f99d33039270c476fb6"
+ ],
+ "reports/phase3/semantic-rubric.txt": [
+  "Phase-3/Results/semantic-rubric.txt",
+  "b34f7da8cd9a32245933e8b4d4fa8bd6823d1bb0dc08dfd49ef205d4ccaca85f"
+ ],
+ "requirements.txt": [
+  "requirements.txt",
+  "21d85453a5f86ab10520a83ad77c8b11bb6ea55d93a299f28327657015322571"
+ ],
+ "src/assess_three_genres.py": [
+  "Phase-2/Code/assess_three_genres.py",
+  "b27f26c844a703b480ced5c65c736b72ad096b7e999e03b96db16ef29e1017fa"
+ ],
+ "src/audit.py": [
+  "Phase-1/Code/audit.py",
+  "08a6ebcf581866863b5bfe3bd53ca7cc369b9fbbf3300ef2af01f3d64723d16b"
+ ],
+ "src/audit_common_prediction.py": [
+  "Phase-2/Code/audit_common_prediction.py",
+  "1dc67b42c4bcb0aca6cbd0d449d741a1950fc92bab2b3c6c9eae4d19f21805d5"
+ ],
+ "src/audit_data_capacity.py": [
+  "Phase-2/Code/audit_data_capacity.py",
+  "dcbfc6a9c5a848098525c3bd152a05b7d26dbfb945d48fdccae3f69c952106af"
+ ],
+ "src/audit_phase2_validity.py": [
+  "Phase-2/Code/audit_phase2_validity.py",
+  "b436370fc597535a636c2198fcf276de11fea77b637023b615fde6ea7ead22b3"
+ ],
+ "src/balanced_genre_feasibility.py": [
+  "Phase-2/Code/balanced_genre_feasibility.py",
+  "1a31e4c31b2fb821998683b506992f92b52c7a69b7e5b2a6e0b601c4b2368ff6"
+ ],
+ "src/build_phase2_report.py": [
+  "Phase-2/Code/build_phase2_report.py",
+  "3af8336ff0cfbb72e0c11620a0c8a8aae0cc0926a17dac65a0086033bcea902f"
+ ],
+ "src/build_predictive_feasibility_report.py": [
+  "Phase-2/Code/build_predictive_feasibility_report.py",
+  "9e72dd46c0c7c906af22673a525f664b83d91f300e7289e7e985abcb9ffff2b3"
+ ],
+ "src/build_report.py": [
+  "Phase-1/Code/build_report.py",
+  "7beee44aef351ff6ef305cc5ff7392d4f5466a4be0d870354bdaa3540425e23e"
+ ],
+ "src/build_validity_report.py": [
+  "Phase-2/Code/build_validity_report.py",
+  "bd91ab0b6955283583a5fcbf21c13ba42fe2cffa69b053614bbdd311350f5727"
+ ],
+ "src/check_style_annotations.py": [
+  "Phase-2/Code/check_style_annotations.py",
+  "d4c1dbc9d619656d4c681bbb11080ab61ed12479e8f2364f9024f5d20ffa0303"
+ ],
+ "src/cohort_feasibility.py": [
+  "Phase-2/Code/cohort_feasibility.py",
+  "e2389af0377acde11ce97ec25c1b15f220915084b71107335a1fad3a8f1085f1"
+ ],
+ "src/describe_style_groups.py": [
+  "Phase-2/Code/describe_style_groups.py",
+  "5bfa330d4199bd697b43a1b52f31be42c96076367109d1b885ebae130c1d81af"
+ ],
+ "src/freeze_analysis_data.py": [
+  "Phase-2/Code/freeze_analysis_data.py",
+  "0dc5223d661730f0c8e152d94264ad1aa17c0a1fc51d57b9f716731ca7ae76d2"
+ ],
+ "src/genre_coverage.py": [
+  "Phase-1/Code/genre_coverage.py",
+  "4fe8c988d10f409c1c0b4c567c96fcb6e6a55121b0d02d30ee983010fc642a95"
+ ],
+ "src/measure_corpus_style.py": [
+  "Phase-2/Code/measure_corpus_style.py",
+  "4048ba0749e40ae83a34a6e737f0688db749c15713f2ca8a63bb3266914a6582"
+ ],
+ "src/phase2_common_book.py": [
+  "Phase-2/Code/phase2_common_book.py",
+  "81d7f59d9d4e94561de1995e05caca9a616a5a30b53a25fcaa8041c957f8e256"
+ ],
+ "src/phase2_figures.py": [
+  "Phase-2/Code/phase2_figures.py",
+  "f3d7a6f698d7a30a395474de78212a7f534ff0ca30c6f609f2f3c84804077502"
+ ],
+ "src/phase2_interpret.py": [
+  "Phase-2/Code/phase2_interpret.py",
+  "2110ce36bb17f95fe239d5cca77be4cbeda3162d70fc36e1cb2b10e3e75a8f0d"
+ ],
+ "src/phase2_patterns.py": [
+  "Phase-2/Code/phase2_patterns.py",
+  "eb2428b853a2c27c3322c561ec5ef85955edae26098fc81aa44936ef39d50ed4"
+ ],
+ "src/phase2_quality.py": [
+  "Phase-2/Code/phase2_quality.py",
+  "c1237538a45cbaf23f096ba4245e30476af529089f24eeae38131bb7927c2a73"
+ ],
+ "src/phase2_reliability.py": [
+  "Phase-2/Code/phase2_reliability.py",
+  "0a1134625e15cb097ab628ba68802528839c152a3a3871cd7561d6bf6432ecdf"
+ ],
+ "src/phase2_sample.py": [
+  "Phase-2/Code/phase2_sample.py",
+  "b1892f2aba302c186c09cf0fa5dfc05e0ade7b08186a1e3583050e18f4f8914f"
+ ],
+ "src/phase2_sensitivity.py": [
+  "Phase-2/Code/phase2_sensitivity.py",
+  "40f97ebbcaabcfb6b86e9349f908a2494a99770fde789ae86406a6211f470f6d"
+ ],
+ "src/phase2_transform.py": [
+  "Phase-2/Code/phase2_transform.py",
+  "df9d7e2aeb06f795353e3416bdfb99c3e3739b769083e37637e5377e5719e01d"
+ ],
+ "src/phase3/base.py": [
+  "Phase-3/Code/base.py",
+  "6412d3a326ddf39d513abc7965f9d070fdb840d53ae9cac8183f9638567dc1d4"
+ ],
+ "src/phase3/data.py": [
+  "Phase-3/Code/data.py",
+  "c7511dbbb488b05967d626d77f22dd4578f096ed3c5f0601301ee95d7169661d"
+ ],
+ "src/phase3/evaluate.py": [
+  "Phase-3/Code/evaluate.py",
+  "3c1e2300b42ed4c5e1b3b8c51ab414ad7209b7f23cf1de647cdf7e2c920a95e1"
+ ],
+ "src/phase3/fusion.py": [
+  "Phase-3/Code/fusion.py",
+  "0b9c047300fe1de625a5aebf5849bd363c5c54503633d4bb733980847a5e2b30"
+ ],
+ "src/phase3/fusion_metrics.py": [
+  "Phase-3/Code/fusion_metrics.py",
+  "ad7b4d46cd642011efc62d1b13f5599f649686a83559c0067e1a855f9600d412"
+ ],
+ "src/phase3/inventory.py": [
+  "Phase-3/Code/inventory.py",
+  "ad9f6ae93cb89bafaf5c5c25c429d0e7a1a8e223a9049903b9088055f181aeef"
+ ],
+ "src/phase3/join.py": [
+  "Phase-3/Code/join.py",
+  "fd4f2df26a354bb0c048899fcc0493d3bc8c97d092f10d8c13a7cc6b471659e7"
+ ],
+ "src/phase3/matrix.py": [
+  "Phase-3/Code/matrix.py",
+  "5ce23badaae75c2b1b827e05453a8903ded0b362573eb50f0d5de74beacd67cb"
+ ],
+ "src/phase3/metadata.py": [
+  "Phase-3/Code/metadata.py",
+  "c1b500366ca2b3188ae2baf3359abd4eff03e1a46c3fe4fd1fd37e3a77fd6b36"
+ ],
+ "src/phase3/net.py": [
+  "Phase-3/Code/net.py",
+  "ff7b5a61729403638d80bf7212cb95f649732e810d720900510ff2635f0ba9ef"
+ ],
+ "src/phase3/ref.csv": [
+  "Phase-3/Code/ref.csv",
+  "882d940b9141a88d86434f75f10918201cf0ee3899a076237b930a7a866060ca"
+ ],
+ "src/phase3/ref.json": [
+  "Phase-3/Code/ref.json",
+  "c6ecbdd0bbb56747c16269f9c96f10219a0f14c5e467e039f6ad4840eb6f0a70"
+ ],
+ "src/phase3/run.py": [
+  "Phase-3/Code/run.py",
+  "9cab13b552b175e2f3322eeb183e74b67142c8cf6aafbe85a0665a23a45c8e24"
+ ],
+ "src/phase3/scan2.py": [
+  "Phase-3/Code/scan2.py",
+  "922058fa45464237b902ebacf025e4e17a888528b704bbbb0eb6cc99166f2fd6"
+ ],
+ "src/phase3/screen.py": [
+  "Phase-3/Code/screen.py",
+  "0e7ee1a72a9b848ca07894b7abfc6e7ab0e8a3cebd944fa8a00084ae0ad9b60a"
+ ],
+ "src/phase3/split.py": [
+  "Phase-3/Code/split.py",
+  "83f00e3df7ddbb5e1f1f324f63d12d3d89a51a8fd192ff068e4df297a73c6004"
+ ],
+ "src/phase3/train.py": [
+  "Phase-3/Code/train.py",
+  "98d1870ea20fa787724b68d5204328b3a4b8024c82f547380e97b1afd6723ce3"
+ ],
+ "src/predictive_feasibility.py": [
+  "Phase-2/Code/predictive_feasibility.py",
+  "40041da5e94a000a0bf011fccf98eacac1003bedc84324e3f072cfa20093d715"
+ ],
+ "src/report_balanced_feasibility.py": [
+  "Phase-2/Code/report_balanced_feasibility.py",
+  "7501c7f4853439dce66ddc579e6c9ef5615697aeed16c8002bfa0b161b2155e9"
+ ],
+ "src/report_three_genres.py": [
+  "Phase-2/Code/report_three_genres.py",
+  "2ff2f20ebae2e2af5609fec1c1c518aaa14cfd1ca841896f8b85c2d301aba6a9"
+ ],
+ "src/report_user_genres.py": [
+  "Phase-2/Code/report_user_genres.py",
+  "0a24a1981f9a9939eb860ee11f17189d5468e10d792a3e1ef9068601cc16cb68"
+ ],
+ "src/review_quality_audit.py": [
+  "Phase-1/Code/review_quality_audit.py",
+  "8b3ba11e2923e398a0087db900cc6ca9f021604a6f1cdc02f8949a9d2482b689"
+ ],
+ "src/review_text_audit.py": [
+  "Phase-1/Code/review_text_audit.py",
+  "077eef1e523c4a0a759f9929124b9b973a350f80d5aac82ac4a7e49648a04c5b"
+ ],
+ "src/run_phase2.py": [
+  "Phase-2/Code/run_phase2.py",
+  "8f4c31d47dbdc966b3e8686d6bac7a8491ad8f467a8fd16fd2a3ff6ad42a4033"
+ ],
+ "src/style_indicators.py": [
+  "Phase-2/Code/style_indicators.py",
+  "728c083279aebba4ab33b4b7fa5a6aabf6ffa95eed3d0a589ac7c7130fe74291"
+ ],
+ "src/style_review_reference.py": [
+  "Phase-2/Code/style_review_reference.py",
+  "1a890e46aefcb7eedb3c87545f2afc7be0acf3bb3000673e30c96bf7a9a6d47d"
+ ],
+ "src/user_genre_profiles.py": [
+  "Phase-2/Code/user_genre_profiles.py",
+  "4cbf6f14e0fee7bc2b8f418a7a10927741613a459a802630cca0ddb6723b59ed"
+ ],
+ "src/writing_style.py": [
+  "Phase-2/Code/writing_style.py",
+  "7c7723b7e61a66be66ffc5beca2c85c833f4ecf0eb68a38d52c3cf10676809cc"
+ ],
+ "tests/test_balanced_genre_feasibility.py": [
+  "Phase-2/Tests/test_balanced_genre_feasibility.py",
+  "8188f68b09389f4ecd989ea99fd7d850772fb8677fe01a865e2a7889635b86b2"
+ ],
+ "tests/test_cohort_feasibility.py": [
+  "Phase-2/Tests/test_cohort_feasibility.py",
+  "64b963ad06312a8593c14c03990eb2a0fd806d0eb165b1ccc93a4c507dbc3f1a"
+ ],
+ "tests/test_freeze_analysis_data.py": [
+  "Phase-2/Tests/test_freeze_analysis_data.py",
+  "e40c1f61ba6852510ebf91a1a42f1a258351eb73d90089d8938fcd2d2d48eaed"
+ ],
+ "tests/test_phase2_pipeline.py": [
+  "Phase-2/Tests/test_phase2_pipeline.py",
+  "a82f6a8052b9479efedf4872510bbbeefe072faa290005358010e65795423b93"
+ ],
+ "tests/test_phase2_validity.py": [
+  "Phase-2/Tests/test_phase2_validity.py",
+  "8136a266e30cf726487410bf3b685fc1e82d09bc3217d6305072750a6c6ffccd"
+ ],
+ "tests/test_predictive_feasibility.py": [
+  "Phase-2/Tests/test_predictive_feasibility.py",
+  "e5389c2b6fbc1080bc65fe357ca27cfbf5b407973e1bb32b40a6a68b967c1a7f"
+ ],
+ "tests/test_style_indicators.py": [
+  "Phase-2/Tests/test_style_indicators.py",
+  "4cffe6e0a450193c2e9af0c1dcf7fe6f141095142198a33e0209caa53c28c095"
+ ],
+ "tests/test_user_genre_profiles.py": [
+  "Phase-2/Tests/test_user_genre_profiles.py",
+  "18f55a32d759ac8b18bb7736a7d9beec0659589adc13c952c0de42333fbbbd09"
+ ],
+ "tests/test_writing_style.py": [
+  "Phase-2/Tests/test_writing_style.py",
+  "4955b0f77a96b463c3a5538e9a509b203e20ec390e0d9b9b245d09f39bbfdef4"
+ ]
+}
